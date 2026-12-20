@@ -54,4 +54,5 @@ Casting may require local-network permission from your operating system.
 
 ## License
 
-Licensed under the [MIT License](./LICENSE). Copyright © 2026 Port OS.
+Licensed under the [MIT License](./LICENSE). Copyright © 2026 [Port OS](https://portoperatingsystem.com/), which also runs
+a hosted [smart home MCP server](https://portoperatingsystem.com/smart-home-mcp/) for Claude, ChatGPT and Grok.
